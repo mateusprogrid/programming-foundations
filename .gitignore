@@ -1,0 +1,11 @@
+# Build output
+out/
+build/
+*.class
+*.exe
+*.out
+
+# IDE files
+.vscode/
+.idea/
+nbproject/private/
